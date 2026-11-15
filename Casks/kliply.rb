@@ -1,6 +1,6 @@
 cask "kliply" do
-  version "1.0.4"
-  sha256 "f1205dde2cdc8b743b696e79e70fdce091997d5003e3feb2ba45fff3df7e9c05"
+  version "1.0.5"
+  sha256 "2756dcbe60725cf7f68a79450f9da6bcc7c3f018853af6b55bfded7b9ebef534"
 
   url "https://kliplyapp.com/download/Kliply-#{version}.zip"
   name "Kliply"
